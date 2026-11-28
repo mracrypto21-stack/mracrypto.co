@@ -1048,7 +1048,7 @@
 .start-stage[open] > .start-stage-head .chevron{transform:rotate(90deg)}
 .start-stage-body{overflow:hidden}
 #auBox .au-group{scroll-margin-top:80px}  /* kā .start-stage: virsraksts neslēpjas zem fiksētajām LV/EN + dalīšanās pogām */
-details.exchange-group[data-ga="open_termini"]{scroll-margin-top:80px}  /* "Kripto termini": kā posmiem, virsraksts augšā */
+details.start-group,details.exchange-group{scroll-margin-top:80px}  /* "Starts", "Kripto biržas", "Kripto termini": kā posmiem, virsraksts augšā */
 .start-stage-in{padding:0 16px 14px}
 .start-stage-in > :first-child{margin-top:0}
 .start-stage-in > :last-child{margin-bottom:0}
@@ -3239,7 +3239,7 @@ a.vid-card:active{transform:translateY(0) scale(0.97)}
     setTimeout(function(){ requestAnimationFrame(frame); }, minDelay);
   }
   document.addEventListener('click',function(ev){
-    var sum=ev.target.closest && ev.target.closest('#auBox summary.au-head, summary.start-stage-head, details.exchange-group[data-ga="open_termini"] > summary.exchange-header');
+    var sum=ev.target.closest && ev.target.closest('#auBox summary.au-head, summary.start-stage-head, details.start-group > summary.start-header, details.exchange-group > summary.exchange-header');
     if(!sum) return;
     var det=sum.parentNode;
     if(!det || det.open) return;                          /* aizvēršana -> bez ritināšanas */
