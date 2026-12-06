@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "17SfVDU-fhU",
+      "title": "1/5 DAĻA BTC NAV",
+      "type": "short",
+      "published": "2026-12-06T15:35:11+00:00",
+      "thumb": "https://i.ytimg.com/vi/17SfVDU-fhU/oar2.jpg",
+      "embeddable": true
+    },
+    {
       "id": "nFR8Iq2N3ZM",
       "title": "BITCOIN KRĪT",
       "type": "short",
@@ -14,14 +22,6 @@
       "type": "short",
       "published": "2026-12-02T15:36:15+00:00",
       "thumb": "https://i.ytimg.com/vi/8pTdBqGfn3M/oar2.jpg",
-      "embeddable": true
-    },
-    {
-      "id": "QLTzQQNldI4",
-      "title": "FIAT VS BTC",
-      "type": "short",
-      "published": "2026-11-30T15:35:20+00:00",
-      "thumb": "https://i.ytimg.com/vi/QLTzQQNldI4/oar2.jpg",
       "embeddable": true
     }
   ]
