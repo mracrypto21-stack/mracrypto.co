@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "PV3fTdf9uhk",
+      "title": "KAS IR FUD",
+      "type": "short",
+      "published": "2026-12-07T15:49:50+00:00",
+      "thumb": "https://i.ytimg.com/vi/PV3fTdf9uhk/oar2.jpg",
+      "embeddable": true
+    },
+    {
       "id": "17SfVDU-fhU",
       "title": "1/5 DAĻA BTC NAV",
       "type": "short",
@@ -14,14 +22,6 @@
       "type": "short",
       "published": "2026-12-04T15:41:39+00:00",
       "thumb": "https://i.ytimg.com/vi/nFR8Iq2N3ZM/oar2.jpg",
-      "embeddable": true
-    },
-    {
-      "id": "8pTdBqGfn3M",
-      "title": "VALST IR LIELĀKAIS DĪLERIS",
-      "type": "short",
-      "published": "2026-12-02T15:36:15+00:00",
-      "thumb": "https://i.ytimg.com/vi/8pTdBqGfn3M/oar2.jpg",
       "embeddable": true
     }
   ]
