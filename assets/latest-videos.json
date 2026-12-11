@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "j7c0mVrybfk",
+      "title": "SAKRITĪBA VAI NĒ?",
+      "type": "short",
+      "published": "2026-12-11T15:32:34+00:00",
+      "thumb": "https://i.ytimg.com/vi/j7c0mVrybfk/oar2.jpg",
+      "embeddable": true
+    },
+    {
       "id": "yjW-mA4hyis",
       "title": "FIAT VS INVEST",
       "type": "short",
@@ -14,14 +22,6 @@
       "type": "short",
       "published": "2026-12-07T15:49:50+00:00",
       "thumb": "https://i.ytimg.com/vi/PV3fTdf9uhk/oar2.jpg",
-      "embeddable": true
-    },
-    {
-      "id": "17SfVDU-fhU",
-      "title": "1/5 DAĻA BTC NAV",
-      "type": "short",
-      "published": "2026-12-06T15:35:11+00:00",
-      "thumb": "https://i.ytimg.com/vi/17SfVDU-fhU/oar2.jpg",
       "embeddable": true
     }
   ]
