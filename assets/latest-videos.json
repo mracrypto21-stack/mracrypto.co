@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "OLHtQpV7_hY",
+      "title": "STRATEGY PĒRK BTC",
+      "type": "short",
+      "published": "2026-12-13T15:28:42+00:00",
+      "thumb": "https://i.ytimg.com/vi/OLHtQpV7_hY/oar2.jpg",
+      "embeddable": true
+    },
+    {
       "id": "j7c0mVrybfk",
       "title": "SAKRITĪBA VAI NĒ?",
       "type": "short",
@@ -14,14 +22,6 @@
       "type": "short",
       "published": "2026-12-09T15:35:11+00:00",
       "thumb": "https://i.ytimg.com/vi/yjW-mA4hyis/oar2.jpg",
-      "embeddable": true
-    },
-    {
-      "id": "PV3fTdf9uhk",
-      "title": "KAS IR FUD",
-      "type": "short",
-      "published": "2026-12-07T15:49:50+00:00",
-      "thumb": "https://i.ytimg.com/vi/PV3fTdf9uhk/oar2.jpg",
       "embeddable": true
     }
   ]
