@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "tx_eFE81Kfo",
+      "title": "STABLECOIN",
+      "type": "short",
+      "published": "2026-12-18T15:29:56+00:00",
+      "thumb": "https://i.ytimg.com/vi/tx_eFE81Kfo/oar2.jpg",
+      "embeddable": true
+    },
+    {
       "id": "23FdWq4fth4",
       "title": "3 MONĒTAS KO PIRKT",
       "type": "short",
@@ -14,14 +22,6 @@
       "type": "short",
       "published": "2026-12-14T15:39:09+00:00",
       "thumb": "https://i.ytimg.com/vi/Xh41iN2iVBQ/oar2.jpg",
-      "embeddable": true
-    },
-    {
-      "id": "OLHtQpV7_hY",
-      "title": "STRATEGY PĒRK BTC",
-      "type": "short",
-      "published": "2026-12-13T15:28:42+00:00",
-      "thumb": "https://i.ytimg.com/vi/OLHtQpV7_hY/oar2.jpg",
       "embeddable": true
     }
   ]
