@@ -4125,7 +4125,10 @@ document.addEventListener('click', function(e) {
   var closeBtn = document.getElementById('shareClose');
   var copyBtn = document.getElementById('shareCopy');
   var titleEl = document.getElementById('shareModalTitle');
-  var shareText = 'Kripto tirgus dati un analīze | Investors kopš 2021. gada | KRIPTO NR. 1, Latvijas kripto mediju, dibinātājs 🇱🇻 | AI un automatizācija 🤖';
+  var SHARE_TXT = {
+    lv: 'Kripto tirgus dati un analīze | Investors kopš 2021. gada | KRIPTO NR. 1, Latvijas kripto mediju, dibinātājs 🇱🇻 | AI un automatizācija 🤖',
+    en: 'Crypto market data & insights | Investor since 2021 | Founder of KRIPTO NR. 1, Latvia\'s crypto media 🇱🇻 | AI & Automation 🤖'
+  };
 
   var TXT = {
     lv: { title: 'Dalīties', copy: 'Kopēt saiti', copied: 'Nokopēts!', aria: 'Dalīties' },
@@ -4134,6 +4137,7 @@ document.addEventListener('click', function(e) {
 
   function curLang(){ return document.documentElement.getAttribute('lang') === 'en' ? 'en' : 'lv'; }
   function shareUrl(){ return location.href; }
+  function shareText(){ return SHARE_TXT[curLang()]; }  /* LV/EN pēc izvēlētās valodas */
 
   function applyTexts(){
     var t = TXT[curLang()];
@@ -4145,7 +4149,7 @@ document.addEventListener('click', function(e) {
 
   function buildLinks(){
     var u = encodeURIComponent(shareUrl());
-    var txt = encodeURIComponent(shareText);
+    var txt = encodeURIComponent(shareText());
     var tg = document.getElementById('shareTelegram');
     var x = document.getElementById('shareX');
     var wa = document.getElementById('shareWhatsapp');
@@ -4183,7 +4187,7 @@ document.addEventListener('click', function(e) {
 
   btn.addEventListener('click', function(){
     if (navigator.share) {
-      navigator.share({ title: shareText, text: shareText, url: shareUrl() }).catch(function(){});
+      navigator.share({ title: shareText(), text: shareText(), url: shareUrl() }).catch(function(){});
     } else {
       openModal();
     }
@@ -4198,7 +4202,7 @@ document.addEventListener('click', function(e) {
   if (copyBtn) {
     copyBtn.addEventListener('click', function(){
       var t = TXT[curLang()];
-      var toCopy = shareText + '\n' + shareUrl();
+      var toCopy = shareText() + '\n' + shareUrl();
       var done = function(){
         copyBtn.dataset.justCopied = '1';
         copyBtn.textContent = t.copied;
