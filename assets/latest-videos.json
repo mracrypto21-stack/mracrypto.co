@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "TiOOONjoCYM",
+      "title": "KAS IR ETF",
+      "type": "short",
+      "published": "2026-12-20T15:37:04+00:00",
+      "thumb": "https://i.ytimg.com/vi/TiOOONjoCYM/oar2.jpg",
+      "embeddable": true
+    },
+    {
       "id": "tx_eFE81Kfo",
       "title": "STABLECOIN",
       "type": "short",
@@ -14,14 +22,6 @@
       "type": "short",
       "published": "2026-12-16T15:38:40+00:00",
       "thumb": "https://i.ytimg.com/vi/23FdWq4fth4/oar2.jpg",
-      "embeddable": true
-    },
-    {
-      "id": "Xh41iN2iVBQ",
-      "title": "RUG PULL",
-      "type": "short",
-      "published": "2026-12-14T15:39:09+00:00",
-      "thumb": "https://i.ytimg.com/vi/Xh41iN2iVBQ/oar2.jpg",
       "embeddable": true
     }
   ]
