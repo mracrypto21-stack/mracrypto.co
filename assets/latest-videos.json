@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "6LWJhGoV0N0",
+      "title": "BITCOIN FUNDS",
+      "type": "short",
+      "published": "2026-12-21T15:37:08+00:00",
+      "thumb": "https://i.ytimg.com/vi/6LWJhGoV0N0/oar2.jpg",
+      "embeddable": true
+    },
+    {
       "id": "TiOOONjoCYM",
       "title": "KAS IR ETF",
       "type": "short",
@@ -14,14 +22,6 @@
       "type": "short",
       "published": "2026-12-18T15:29:56+00:00",
       "thumb": "https://i.ytimg.com/vi/tx_eFE81Kfo/oar2.jpg",
-      "embeddable": true
-    },
-    {
-      "id": "23FdWq4fth4",
-      "title": "3 MONĒTAS KO PIRKT",
-      "type": "short",
-      "published": "2026-12-16T15:38:40+00:00",
-      "thumb": "https://i.ytimg.com/vi/23FdWq4fth4/oar2.jpg",
       "embeddable": true
     }
   ]
