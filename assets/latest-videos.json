@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "-PebBQrgAMs",
+      "title": "CHRISTMAS TIME",
+      "type": "short",
+      "published": "2026-12-25T15:38:51+00:00",
+      "thumb": "https://i.ytimg.com/vi/-PebBQrgAMs/oar2.jpg",
+      "embeddable": true
+    },
+    {
       "id": "0Q3x7ypshMY",
       "title": "DCA",
       "type": "short",
@@ -14,14 +22,6 @@
       "type": "short",
       "published": "2026-12-21T15:37:08+00:00",
       "thumb": "https://i.ytimg.com/vi/6LWJhGoV0N0/oar2.jpg",
-      "embeddable": true
-    },
-    {
-      "id": "TiOOONjoCYM",
-      "title": "KAS IR ETF",
-      "type": "short",
-      "published": "2026-12-20T15:37:04+00:00",
-      "thumb": "https://i.ytimg.com/vi/TiOOONjoCYM/oar2.jpg",
       "embeddable": true
     }
   ]
