@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "uFTb4X4quiM",
+      "title": "COINBASE HACK",
+      "type": "short",
+      "published": "2026-12-28T15:42:36+00:00",
+      "thumb": "https://i.ytimg.com/vi/uFTb4X4quiM/oar2.jpg",
+      "embeddable": true
+    },
+    {
       "id": "yS6esfVOS4Q",
       "title": "KUCOIN BAN",
       "type": "short",
@@ -14,14 +22,6 @@
       "type": "short",
       "published": "2026-12-25T15:38:51+00:00",
       "thumb": "https://i.ytimg.com/vi/-PebBQrgAMs/oar2.jpg",
-      "embeddable": true
-    },
-    {
-      "id": "0Q3x7ypshMY",
-      "title": "DCA",
-      "type": "short",
-      "published": "2026-12-23T15:43:12+00:00",
-      "thumb": "https://i.ytimg.com/vi/0Q3x7ypshMY/oar2.jpg",
       "embeddable": true
     }
   ]
